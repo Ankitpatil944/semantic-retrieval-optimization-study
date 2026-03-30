@@ -1,0 +1,18 @@
+﻿[
+  {
+    "query": "How do dense vectors help search when wording changes?",
+    "relevant_doc_ids": [0]
+  },
+  {
+    "query": "Which library performs nearest neighbor search over embeddings?",
+    "relevant_doc_ids": [1, 5]
+  },
+  {
+    "query": "Why is chunk size important in retrieval systems?",
+    "relevant_doc_ids": [3]
+  },
+  {
+    "query": "What do sentence transformers provide for semantic retrieval?",
+    "relevant_doc_ids": [2]
+  }
+]

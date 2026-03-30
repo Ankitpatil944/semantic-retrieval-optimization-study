@@ -1,0 +1,11 @@
+Semantic retrieval maps documents and queries into a shared dense vector space, allowing systems to find relevant content even when the wording differs from the user query. This makes retrieval more robust than exact keyword matching in many real-world search settings.
+
+FAISS is a library developed for efficient similarity search over high-dimensional vectors. It is commonly used in semantic search systems to index dense embeddings and retrieve the nearest neighbors with low latency, even when the collection grows larger.
+
+Sentence Transformers provide a practical way to generate text embeddings for semantic search tasks. Pre-trained models such as all-MiniLM-L6-v2 can encode short passages and queries into compact vectors that capture semantic meaning.
+
+Chunking is an important design decision in retrieval systems. Small chunks often improve retrieval precision by isolating focused ideas, while larger chunks preserve more context and may help downstream question answering or summarization pipelines.
+
+Research prototypes for retrieval systems usually begin with a small corpus, a pre-trained embedding model, and a simple nearest-neighbor index. This baseline is useful for validating data flow, inspecting errors, and testing how retrieval quality changes under different configurations.
+
+Vector databases and FAISS-like indexes are central components in retrieval-augmented systems. Their role is to store dense vector representations and enable fast similarity search that can surface semantically related passages for a given query.
